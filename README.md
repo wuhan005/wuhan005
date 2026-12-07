@@ -20,12 +20,12 @@
 
 ### 🛠️ &nbsp;Some cool gadgets I made
 
-- 📫 [NekoBox](https://github.com/wuhan005/NekoBox) - Anonymous question box  / `Go` `GORM` `Flamego` `Uptrace` `CRUD` `reCaptcha`
-- 💓 [mebeats](https://github.com/wuhan005/mebeats) - Real-time MiBand heart rate data collection  / `Go` `Bluetooh Low Energy` `Flamego` `Image generation`
-- 🎤 [sayrud](https://github.com/sayrud/sayrud) - Yet another collaborative spreadsheet.  / `Go` `Flamego` `GORM` `Postgres` `Schemaless` `LLM`
+- 📫 [NekoBox](https://github.com/wuhan005/NekoBox) - Anonymous question box / [★301](https://github.com/wuhan005/NekoBox/stargazers) / `Go` `GORM` `Flamego` `Uptrace` `CRUD` `reCaptcha`
+- 💓 [mebeats](https://github.com/wuhan005/mebeats) - Real-time MiBand heart rate data collection / [★265](https://github.com/wuhan005/mebeats/stargazers) / `Go` `Bluetooh Low Energy` `Flamego` `Image generation`
+- 🎤 [sayrud](https://github.com/sayrud/sayrud) - Yet another collaborative spreadsheet. / [★6](https://github.com/sayrud/sayrud/stargazers) / `Go` `Flamego` `GORM` `Postgres` `Schemaless` `LLM`
 - 🤗 [tako.chat](https://tako.chat) - Lightweight wrapper platform for large language models.  / `Go` `Flamego` `GORM` `Postgres` `LLM`
-- ✅ [govalid](https://github.com/wuhan005/govalid) - A simple Go form validator.  / `Go`
-- 🚩 [Cardinal](https://github.com/05sec/Cardinal) - [Archive] CTF AWD platform  / `Go` `GORM` `Vue` `Server-Sent Events` `CRUD`
+- ✅ [govalid](https://github.com/wuhan005/govalid) - A simple Go form validator. / [★8](https://github.com/wuhan005/govalid/stargazers) / `Go`
+- 🚩 [Cardinal](https://github.com/05sec/Cardinal) - [Archive] CTF AWD platform / [★1000](https://github.com/05sec/Cardinal/stargazers) / `Go` `GORM` `Vue` `Server-Sent Events` `CRUD`
 - 🔮 [Elaina](https://github.com/wuhan005/Elaina) - WebAssembly-powered remote code runner.  / `Go` `React` `WebAssembly` `CodeMirror`
 - 🧹 [Houki](https://github.com/wuhan005/Houki) - Customizable MitM proxy  / `Go` `MitM` `HTTP(S)` `Flamego` `alpine.js` `SQLite`
 - 😵 [ingress-custom-error-pages](https://github.com/wuhan005/ingress-custom-error-pages) - Customized error pages for Nginx Ingress and Traefik  / `Go` `Flamego` `Kubernetes` `Nginx Ingress`
