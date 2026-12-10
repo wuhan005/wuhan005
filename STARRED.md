@@ -1916,7 +1916,7 @@
 - [goretk/gore](https://github.com/goretk/gore) - GoRE - Package gore is a library for analyzing Go binaries
 - [gobuffalo/packr](https://github.com/gobuffalo/packr) - The simple and easy way to embed static files into Go binaries.
 - [bradrydzewski/togo](https://github.com/bradrydzewski/togo) - Tool for converting files to Go code
-- [fcwu/docker-ubuntu-vnc-desktop](https://github.com/fcwu/docker-ubuntu-vnc-desktop) - A Docker image to provide web VNC interface to access Ubuntu LXDE/LxQT desktop environment.
+- [fcwu/docker-ubuntu-vnc-desktop](https://github.com/fcwu/docker-ubuntu-vnc-desktop) - docker-ubuntu-vnc-desktop is a Docker image to provide web VNC interface to access an Ubuntu or Debian desktop: Xfce, or GNOME with the Ubuntu look
 - [gopwn/pwn](https://github.com/gopwn/pwn) - pwntools for go!
 - [ambionics/phpggc](https://github.com/ambionics/phpggc) - PHPGGC is a library of PHP unserialize() payloads along with a tool to generate them, from command line or programmatically.
 - [D-3CTF/D3CTF-2019-Challenges](https://github.com/D-3CTF/D3CTF-2019-Challenges) - 
