@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">E99p1ant&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1123, Total Commits  (last year) : 312, Total PRs: 268, Total Issues: 41, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 1123, Total Commits  (last year) : 312, Total PRs: 269, Total Issues: 41, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 33.383421686262174;
+        stroke-dashoffset: 33.3623592925814;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >268</text>
+      >269</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
