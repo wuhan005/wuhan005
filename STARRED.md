@@ -1100,7 +1100,6 @@
 - [valyala/quicktemplate](https://github.com/valyala/quicktemplate) - Fast, powerful, yet easy to use template engine for Go. Optimized for speed, zero memory allocations in hot paths. Up to 20x faster than html/template
 - [Jeiwan/blockchain_go](https://github.com/Jeiwan/blockchain_go) - A simplified blockchain implementation in Golang
 - [golang-design/go-questions](https://github.com/golang-design/go-questions) - 📖 Go 程序员面试笔试宝典 | 从问题切入，串连  Go 语言相关的所有知识，融会贯通。 https://golang.design/go-questions
-- [qmcloud/momo](https://github.com/qmcloud/momo) - php直播go直播,短视频,直播带货,语音聊天室,陪玩系统源码。
 - [redis/go-redis](https://github.com/redis/go-redis) - Redis Go client
 - [geektutu/7days-golang](https://github.com/geektutu/7days-golang) - 7 days golang programs from scratch (web framework Gee, distributed cache GeeCache, object relational mapping ORM framework GeeORM, rpc framework GeeRPC etc)  7天用Go动手写/从零实现系列
 - [go-kratos/kratos](https://github.com/go-kratos/kratos) - Your ultimate Go microservices framework for the cloud-native era.
@@ -1778,7 +1777,7 @@
 - [Kyomotoi/AnimeThesaurus](https://github.com/Kyomotoi/AnimeThesaurus) - hso!
 - [blacktunes/hiiro-button](https://github.com/blacktunes/hiiro-button) - Hiiro的语音按钮
 - [cel-expr/cel-spec](https://github.com/cel-expr/cel-spec) - Common Expression Language -- specification and binary representation
-- [jjf012/gopoc](https://github.com/jjf012/gopoc) - 用cel-go重现了长亭xray的poc检测功能的轮子
+- [safecat1/gopoc](https://github.com/safecat1/gopoc) - 用cel-go重现了长亭xray的poc检测功能的轮子
 - [AlexanderZhou01/China-software-copyright](https://github.com/AlexanderZhou01/China-software-copyright) - Chinese software copyright application template document
 - [bin-maker/BYPASS-CDN](https://github.com/bin-maker/BYPASS-CDN) - 
 - [cuelang/cue](https://github.com/cuelang/cue) - CUE has moved to https://github.com/cue-lang/cue
@@ -1935,6 +1934,7 @@
 - [menghuan/lnmp-code-analysis](https://github.com/menghuan/lnmp-code-analysis) - PHP7/Redis5/Nginx/Linux/Mysql/Kafka/ElasticSearch/Etcd等等底层原理以及源码分析
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world
 - [mm0r1/exploits](https://github.com/mm0r1/exploits) - Pwn stuff.
+- [qmcloud/momo](https://github.com/qmcloud/momo) - 开源 AI 数字人工作台于全直播平台,一套代码同时支持 1V1 实时视频陪伴与数字人直播间， 核心链路可在本地电脑单卡 RTX 4090/5090 上运行，无需云端 API Key，token，积分等花销，0费用。
 - [l3m0n/Bypass_Disable_functions_Shell](https://github.com/l3m0n/Bypass_Disable_functions_Shell) - 一个各种方式突破Disable_functions达到命令执行的shell
 - [ev0A/Mysqlist](https://github.com/ev0A/Mysqlist) - Mysql Server端伪造-任意文件读取-CTF快速利用脚本
 - [uknowsec/Active-Directory-Pentest-Notes](https://github.com/uknowsec/Active-Directory-Pentest-Notes) - 个人域渗透学习笔记
