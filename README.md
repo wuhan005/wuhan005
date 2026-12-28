@@ -25,11 +25,11 @@
 - 🎤 [sayrud](https://github.com/sayrud/sayrud) - Yet another collaborative spreadsheet. / [★6](https://github.com/sayrud/sayrud/stargazers) / `Go` `Flamego` `GORM` `Postgres` `Schemaless` `LLM`
 - 🤗 [tako.chat](https://tako.chat) - Lightweight wrapper platform for large language models.  / `Go` `Flamego` `GORM` `Postgres` `LLM`
 - ✅ [govalid](https://github.com/wuhan005/govalid) - A simple Go form validator. / [★8](https://github.com/wuhan005/govalid/stargazers) / `Go`
-- 🚩 [Cardinal](https://github.com/05sec/Cardinal) - [Archive] CTF AWD platform / [★998](https://github.com/05sec/Cardinal/stargazers) / `Go` `GORM` `Vue` `Server-Sent Events` `CRUD`
+- 🚩 [Cardinal](https://github.com/05sec/Cardinal) - [Archive] CTF AWD platform / [★997](https://github.com/05sec/Cardinal/stargazers) / `Go` `GORM` `Vue` `Server-Sent Events` `CRUD`
 - 🔮 [Elaina](https://github.com/wuhan005/Elaina) - WebAssembly-powered remote code runner. / [★45](https://github.com/wuhan005/Elaina/stargazers) / `Go` `React` `WebAssembly` `CodeMirror`
 - 🧹 [Houki](https://github.com/wuhan005/Houki) - Customizable MitM proxy / [★30](https://github.com/wuhan005/Houki/stargazers) / `Go` `MitM` `HTTP(S)` `Flamego` `alpine.js` `SQLite`
 - 😵 [ingress-custom-error-pages](https://github.com/wuhan005/ingress-custom-error-pages) - Customized error pages for Nginx Ingress and Traefik / [★6](https://github.com/wuhan005/ingress-custom-error-pages/stargazers) / `Go` `Flamego` `Kubernetes` `Nginx Ingress`
-- 🪤 [k8s-image-replacer](https://github.com/wuhan005/k8s-image-replacer) - Replace image when creating pod, aims to speed up image pulling / [★6](https://github.com/wuhan005/k8s-image-replacer/stargazers) / `Go` `Flamego` `Kubernetes` `Mutating Webhook`
+- 🪤 [k8s-image-replacer](https://github.com/wuhan005/k8s-image-replacer) - Replace image when creating pod, aims to speed up image pulling / [★5](https://github.com/wuhan005/k8s-image-replacer/stargazers) / `Go` `Flamego` `Kubernetes` `Mutating Webhook`
 - 🚜 [forklift](https://github.com/wuhan005/forklift) - Lightweight container image pre-download component for Kubernetes / [★9](https://github.com/wuhan005/forklift/stargazers) / `Go` `Kubernetes` `Helm Chart`
 - 💫 [Asteroid](https://github.com/wuhan005/Asteroid) - [Archive] CTF AWD real-time 3D data visualization / [★142](https://github.com/wuhan005/Asteroid/stargazers) / `C#` `Unity3D` `WebSocket`
 - 🔧 [jkit](https://github.com/wuhan005/jkit) - CLI tool for JSON / [★6](https://github.com/wuhan005/jkit/stargazers) / `Go` `JSON`
