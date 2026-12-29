@@ -442,7 +442,7 @@
 
 ## c 
 
-- [solod-dev/solod](https://github.com/solod-dev/solod) - A subset of Go that translates to C
+- [solod-dev/solod](https://github.com/solod-dev/solod) - Batteries-included C library inspired by Go
 - [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [libimobiledevice/libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) - A cross-platform protocol library to communicate with iOS devices
 
@@ -825,7 +825,6 @@
 
 ## go 
 
-- [solod-dev/solod](https://github.com/solod-dev/solod) - A subset of Go that translates to C
 - [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) - An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.
 - [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [RealAlexandreAI/json-repair](https://github.com/RealAlexandreAI/json-repair) - 🔧 Repair JSON！Solution for JSON Anomalies from LLMs.
@@ -1379,7 +1378,6 @@
 
 ## language 
 
-- [solod-dev/solod](https://github.com/solod-dev/solod) - A subset of Go that translates to C
 - [viraptor/phply](https://github.com/viraptor/phply) - PHP parser written in Python using PLY
 
 ## laravel 
